@@ -1,6 +1,6 @@
 ---
 title: "coffee-shops"
-output: html_document
+output: github_document
 ---
 
 ```{r, echo = FALSE}
@@ -16,25 +16,25 @@ pacman::p_load(
 
 ```{r, echo = FALSE}
 df <- tribble(
-  ~name, ~address, ~city, ~zip_code, ~ava_rating, ~misha_rating
-  "Crema", "", "Minneapolis", "", NA, NA,
-  "Smith", "", "Eden Prairie", "", NA, NA,
-  "The lobby", "", "Excelsior", "", NA, NA,
-  "Jones Coffee", "", "Chaska", "", NA, NA,
-  "Spyhouse", "", "St Paul", "", 3, NA,
-  "Silver Fern", "", "Minneapolis", "", 4, NA,
-  "Fina's", "", "Wayzata", "", 5, NA,
-  "Getaway Motor Cafe", "", "Carver", "", NA, NA,
-  "In the loop", "", "Minneapolis", "", NA, NA,
-  "Grocer's table", "", "Wayzata", "", 4, NA,
-  "Brim", "", "Edina", "", NA, NA,
-  "Momo Cafe", "", "Minneapolis", "", 4, NA,
-  "Jenni's Cafe", "", "St Paul", "", NA, NA,
-  "Cafe Milagro", "", "St Paul", "", NA, NA,
-  "Fawkes Alley", "", "Minneapolis", "", NA, NA,
-  "Tact Coffee", "", "St Paul", "", NA, NA,
-  "Cafe Yoto", "", "Minneapolis", "", NA, NA,
-  "Boba 4EVA", "", "Stillwater", "", NA, NA,
+  ~name, ~address, ~city, ~zip_code, ~ava_rating, ~misha_rating,
+  "Crema", "", "Minneapolis", NA, NA, NA,
+  "Smith", "", "Eden Prairie", NA, NA, NA,
+  "The lobby", "", "Excelsior", NA, NA, NA,
+  "Jones Coffee", "", "Chaska", NA, NA, NA,
+  "Spyhouse", "", "St Paul", NA, 3, NA,
+  "Silver Fern", "", "Minneapolis", NA, 4, NA,
+  "Fina's", "", "Wayzata", NA, 5, NA,
+  "Getaway Motor Cafe", "", "Carver", NA, NA, NA,
+  "In the loop", "", "Minneapolis", NA, NA, NA,
+  "Grocer's table", "", "Wayzata", NA, 4, NA,
+  "Brim", "", "Edina", NA, NA, NA,
+  "Momo Cafe", "", "Minneapolis", NA, 4, NA,
+  "Jenni's Cafe", "", "St Paul", NA, NA, NA,
+  "Cafe Milagro", "", "St Paul", NA, NA, NA,
+  "Fawkes Alley", "", "Minneapolis", NA, NA, NA,
+  "Tact Coffee", "", "St Paul", NA, NA, NA,
+  "Cafe Yoto", "", "Minneapolis", NA, NA, NA,
+  "Boba 4EVA", "", "Stillwater", NA, NA, NA,
   "Little Joy Coffee", "300 Division St S", "Northfield", 55057, NA, NA
 )
 ```
