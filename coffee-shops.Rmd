@@ -1,0 +1,50 @@
+---
+title: "coffee-shops"
+output: html_document
+---
+
+```{r, echo = FALSE}
+if (!requireNamespace("pacman", quietly = TRUE)) {
+  install.packages("pacman")
+}
+
+pacman::p_load(
+  tidyverse,
+  ggplot2
+)
+```
+
+```{r, echo = FALSE}
+df <- tribble(
+  ~name, ~address, ~city, ~zip_code, ~ava_rating, ~misha_rating
+  "Crema", "", "Minneapolis", "", NA, NA,
+  "Smith", "", "Eden Prairie", "", NA, NA,
+  "The lobby", "", "Excelsior", "", NA, NA,
+  "Jones Coffee", "", "Chaska", "", NA, NA,
+  "Spyhouse", "", "St Paul", "", 3, NA,
+  "Silver Fern", "", "Minneapolis", "", 4, NA,
+  "Fina's", "", "Wayzata", "", 5, NA,
+  "Getaway Motor Cafe", "", "Carver", "", NA, NA,
+  "In the loop", "", "Minneapolis", "", NA, NA,
+  "Grocer's table", "", "Wayzata", "", 4, NA,
+  "Brim", "", "Edina", "", NA, NA,
+  "Momo Cafe", "", "Minneapolis", "", 4, NA,
+  "Jenni's Cafe", "", "St Paul", "", NA, NA,
+  "Cafe Milagro", "", "St Paul", "", NA, NA,
+  "Fawkes Alley", "", "Minneapolis", "", NA, NA,
+  "Tact Coffee", "", "St Paul", "", NA, NA,
+  "Cafe Yoto", "", "Minneapolis", "", NA, NA,
+  "Boba 4EVA", "", "Stillwater", "", NA, NA,
+  "Little Joy Coffee", "300 Division St S", "Northfield", 55057, NA, NA
+)
+```
+List of coffee shops to go to!
+```{r}
+print(df)
+```
+Where are they?
+```{r}
+ggplot(df, aes(x = city)) +
+  geom_histogram(fill = "pink", stat = "count") +
+  labs(title = "Coffee shops by city", x = "Cities", y = "Count")
+```
